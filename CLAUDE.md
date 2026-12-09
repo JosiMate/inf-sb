@@ -50,14 +50,14 @@ Informatyka w branżowej szkole I stopnia, klasa **1W** (30 h w cyklu). MkDocs M
 
 Temat wynika z wymagań na oceny, nie odwrotnie. Zanim cokolwiek napiszesz:
 
-1. **Znajdź wymagania tematu** (gdzie — niżej). Czytaj tylko blok jego działu, nie całą stronę.
+1. **Znajdź wymagania tematu.** Wymagania edukacyjne to zawsze pierwszy temat serwisu (`wymagania-i-bhp.md`) — szczegóły niżej. Czytaj tylko blok jego działu, nie całą stronę.
 2. **„O tym temacie”:** godziny, dział i zapisy podstawy programowej przepisz z tabeli działu — kodów nie wymyślaj.
 3. **Kryteria sukcesu** (1. osoba) = wymagania na 2–5 dotyczące tego tematu, przełożone na język ucznia. Każde takie wymaganie ma pokrycie w ćwiczeniu, „Przewiduj” albo polu karty pracy.
 4. **Stopniowanie ćwiczeń jak w wymaganiach:** konieczne/podstawowe (2–3) → z podpowiedziami (4) → samodzielne, problemowe (5). Wymagania na 6 realizują zadania działowe (`zadania6`), nie temat.
 5. **Karta pracy:** pole `poziom` = poziom wymagań, który to pole sprawdza.
 6. Wymagań **nie zmieniaj** bez polecenia (strona musi zgadzać się z dokumentem `docs/pliki/wymagania-edukacyjne-*.docx`). Rozjazd temat ↔ wymagania wpisz do „Do sprawdzenia”.
 
-**Gdzie:** źródłem jest `narzedzia/daneSB.json` — każdy temat działu ma `godziny` i `oceny` (`dop`/`dst`/`db`/`bdb`/`cel`). Strona wymagań jest generowana — zmiany tylko w JSON + `genstrony_sb.py`. Czytaj jeden dział: `python -c "import json;d=json.load(open('narzedzia/daneSB.json',encoding='utf-8'));print(json.dumps(d[N-1],ensure_ascii=False,indent=1))"`.
+**Gdzie:** pierwszy temat `docs/dzial-1/wymagania-i-bhp.md`, sekcja „Wymagania na poszczególne oceny” — blok `??? abstract "Dział …"`. Szukaj: `grep -n "Dział \|<tytuł tematu>" docs/dzial-1/wymagania-i-bhp.md`, potem Read z offset/limit. Ta strona jest **generowana** z `narzedzia/daneSB.json` — zmiany wymagań tylko w JSON + `genstrony_sb.py`.
 
 ## Wzorzec do naśladowania
 
