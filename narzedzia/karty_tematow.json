@@ -6,22 +6,101 @@
    {
     "nr": 1,
     "poziom": "Podstawowe",
-    "tresc": "Utwórz prosty dokument z dwoma warstwami: tłem jednokolorowym oraz wyciętym prostokątnym zdjęciem wyrobu branżowego. Dodaj prosty napis z nazwą firmy."
+    "tresc": "Utwórz prosty dokument z dwoma warstwami: tłem jednokolorowym oraz wyciętym prostokątnym zdjęciem wyrobu branżowego. Dodaj prosty napis z nazwą firmy.",
+    "tytul": "Dwie warstwy: tło i zdjęcie wyrobu",
+    "poziom_karty": "wymagania konieczne · ocena 2",
+    "tabela": [
+     [
+      "c1_warstwy",
+      "Nazwy warstw w dokumencie od dołu do góry",
+      "np. tło, wyrób, napis"
+     ],
+     [
+      "c1_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ]
+    ],
+    "pytanie": "Jak wyciąłeś prostokątne zdjęcie i jak ustawiłeś napis z nazwą firmy",
+    "zrzut": "panel warstw i gotowy dokument"
    },
    {
     "nr": 2,
     "poziom": "Średnio zaawansowane",
-    "tresc": "Wytnij za pomocą <em>Różdżki</em> lub <em>Lasso</em> skomplikowany produkt ze zdjęcia z niejednolitym tłem i wklej go na plenerowe tło reklamowe. Dodaj cień pod obiektem."
+    "tresc": "Wytnij za pomocą <em>Różdżki</em> lub <em>Lasso</em> skomplikowany produkt ze zdjęcia z niejednolitym tłem i wklej go na plenerowe tło reklamowe. Dodaj cień pod obiektem.",
+    "tytul": "Wycięty produkt na tle plenerowym z cieniem",
+    "poziom_karty": "wymagania podstawowe · ocena 3",
+    "tabela": [
+     [
+      "c2_narzedzie",
+      "Narzędzie zaznaczania (Różdżka czy Lasso) i dlaczego",
+      ""
+     ],
+     [
+      "c2_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ]
+    ],
+    "pytanie": "Jak poprawiłeś krawędzie wycięcia i jak zrobiłeś cień pod obiektem",
+    "zrzut": "produkt na nowym tle — widać cień"
    },
    {
     "nr": 3,
     "poziom": "Branżowe",
-    "tresc": "Przygotuj grafikę promocyjną na portal społecznościowy przedstawiającą produkt lub usługę z Twojej branży (np. naprawa auta, mebel na wymiar, usługa fryzjerska/gastronomiczna). Użyj tekstu, logo i ozdobnej ramki."
+    "tresc": "Przygotuj grafikę promocyjną na portal społecznościowy przedstawiającą produkt lub usługę z Twojej branży (np. naprawa auta, mebel na wymiar, usługa fryzjerska/gastronomiczna). Użyj tekstu, logo i ozdobnej ramki.",
+    "tytul": "Grafika promocyjna dla portalu społecznościowego",
+    "poziom_karty": "wymagania rozszerzające · ocena 4 · ćwiczenie branżowe",
+    "tabela": [
+     [
+      "c3_plik",
+      "Nazwa pliku z tym ćwiczeniem",
+      ""
+     ],
+     [
+      "c3_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ],
+     [
+      "c3_produkt",
+      "Produkt lub usługa z Twojej branży",
+      ""
+     ],
+     [
+      "c3_format",
+      "Rozmiar grafiki w pikselach",
+      "np. 1080 × 1080"
+     ]
+    ],
+    "pytanie": "Jak ułożyłeś tekst, logo i ramkę, żeby grafika była czytelna na telefonie",
+    "zrzut": "gotowa grafika promocyjna"
    },
    {
     "nr": 4,
     "poziom": "Zaawansowane",
-    "tresc": "Zastosuj maskę warstwy (Layer Mask) oraz gradient do łagodnego przejścia (przenikania) dwóch zdjęć tła w projekcie reklamowym."
+    "tresc": "Zastosuj maskę warstwy (Layer Mask) oraz gradient do łagodnego przejścia (przenikania) dwóch zdjęć tła w projekcie reklamowym.",
+    "tytul": "Przenikanie dwóch zdjęć maską warstwy",
+    "poziom_karty": "wymagania dopełniające · ocena 5",
+    "tabela": [
+     [
+      "c4_plik",
+      "Nazwa pliku z tym ćwiczeniem",
+      ""
+     ],
+     [
+      "c4_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ],
+     [
+      "c4_zdjecia",
+      "Jakie dwa zdjęcia tła połączyłeś",
+      ""
+     ]
+    ],
+    "pytanie": "Jak zastosowałeś maskę i gradient oraz jak poprawiłeś miejsce przejścia",
+    "zrzut": "projekt z płynnym przejściem między zdjęciami i panel warstw z maską"
    }
   ]
  },
@@ -32,22 +111,101 @@
    {
     "nr": 1,
     "poziom": "Podstawowe",
-    "tresc": "Otwórz w edytorze chmurowym przechylone zdjęcie i skoryguj jego kadrowanie oraz prostoliniowość horyzontu."
+    "tresc": "Otwórz w edytorze chmurowym przechylone zdjęcie i skoryguj jego kadrowanie oraz prostoliniowość horyzontu.",
+    "tytul": "Kadrowanie i prostowanie horyzontu",
+    "poziom_karty": "wymagania konieczne · ocena 2",
+    "tabela": [
+     [
+      "c1_edytor",
+      "Edytor, w którym pracowałeś",
+      ""
+     ],
+     [
+      "c1_kat",
+      "O ile stopni obróciłeś zdjęcie",
+      ""
+     ]
+    ],
+    "pytanie": "Jak znalazłeś poziom horyzontu i co przyciąłeś",
+    "zrzut": "zdjęcie przed i po"
    },
    {
     "nr": 2,
     "poziom": "Średnio zaawansowane",
-    "tresc": "Za pomocą narzędzi korekcji tonalnej (<em>Poziomy</em> lub <em>Jasność/Kontrast</em>) popraw niedoświetlone zdjęcie wykonane w ciemnym pomieszczeniu."
+    "tresc": "Za pomocą narzędzi korekcji tonalnej (<em>Poziomy</em> lub <em>Jasność/Kontrast</em>) popraw niedoświetlone zdjęcie wykonane w ciemnym pomieszczeniu.",
+    "tytul": "Rozjaśnienie niedoświetlonego zdjęcia",
+    "poziom_karty": "wymagania podstawowe · ocena 3",
+    "tabela": [
+     [
+      "c2_narzedzie",
+      "Narzędzie korekcji (Poziomy czy Jasność/Kontrast)",
+      ""
+     ],
+     [
+      "c2_ustawienia",
+      "Ustawienia, które dały najlepszy efekt",
+      ""
+     ]
+    ],
+    "pytanie": "Co zmieniło się w histogramie i w wyglądzie zdjęcia",
+    "zrzut": "zdjęcie przed i po korekcji"
    },
    {
     "nr": 3,
     "poziom": "Branżowe",
-    "tresc": "Pobierz zdjęcie elementu technicznego z rysą lub zabrudzeniem. Użyj narzędzia <em>Stempel</em> / <em>Naprawianie</em>, aby bezśladowo usunąć uszkodzenie z powierzchni."
+    "tresc": "Pobierz zdjęcie elementu technicznego z rysą lub zabrudzeniem. Użyj narzędzia <em>Stempel</em> / <em>Naprawianie</em>, aby bezśladowo usunąć uszkodzenie z powierzchni.",
+    "tytul": "Usuwanie rysy lub zabrudzenia stemplem",
+    "poziom_karty": "wymagania rozszerzające · ocena 4 · ćwiczenie branżowe",
+    "tabela": [
+     [
+      "c3_plik",
+      "Nazwa pliku z tym ćwiczeniem",
+      ""
+     ],
+     [
+      "c3_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ],
+     [
+      "c3_wada",
+      "Jaką wadę usuwałeś i z jakiego elementu",
+      ""
+     ]
+    ],
+    "pytanie": "Jak dobrałeś źródło stempla, żeby naprawa była niewidoczna",
+    "zrzut": "fragment przed i po — widać, że śladu nie ma"
    },
    {
     "nr": 4,
     "poziom": "Zaawansowane",
-    "tresc": "Wykonaj pełną korektę zdjęcia produktowego dla swojej branży: skadruj obraz, popraw balans bieli, wyretuszuj tło, wyostrz kluczowy detal i wyeksportuj wynik w dwóch wersjach (do druku i na stronę www)."
+    "tresc": "Wykonaj pełną korektę zdjęcia produktowego dla swojej branży: skadruj obraz, popraw balans bieli, wyretuszuj tło, wyostrz kluczowy detal i wyeksportuj wynik w dwóch wersjach (do druku i na stronę www).",
+    "tytul": "Pełna korekta zdjęcia produktowego",
+    "poziom_karty": "wymagania dopełniające · ocena 5",
+    "tabela": [
+     [
+      "c4_plik",
+      "Nazwa pliku z tym ćwiczeniem",
+      ""
+     ],
+     [
+      "c4_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ],
+     [
+      "c4_wersje",
+      "Nazwy plików: wersja do druku i wersja na stronę www",
+      ""
+     ],
+     [
+      "c4_rozmiary",
+      "Rozmiar obu wersji",
+      "w pikselach i MB"
+     ]
+    ],
+    "pytanie": "Jakie korekty zrobiłeś po kolei i czym różnią się obie wersje wyniku",
+    "zrzut": "zdjęcie przed i po oraz informacje o obu plikach"
    }
   ]
  },
@@ -58,22 +216,106 @@
    {
     "nr": 1,
     "poziom": "Podstawowe",
-    "tresc": "Przygotuj jednostronicowy dokument zawierający trzy nagłówki pierwszego stopnia oraz skompletowaną listę wielopoziomową. Zastosuj wbudowane style."
+    "tresc": "Przygotuj jednostronicowy dokument zawierający trzy nagłówki pierwszego stopnia oraz skompletowaną listę wielopoziomową. Zastosuj wbudowane style.",
+    "tytul": "Nagłówki, lista wielopoziomowa i style",
+    "poziom_karty": "wymagania konieczne · ocena 2",
+    "tabela": [
+     [
+      "c1_style",
+      "Użyte style akapitowe",
+      ""
+     ],
+     [
+      "c1_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ]
+    ],
+    "pytanie": "Jak zastosowałeś style i jak zbudowałeś listę wielopoziomową",
+    "zrzut": "dokument — widać nagłówki i listę"
    },
    {
     "nr": 2,
     "poziom": "Średnio zaawansowane",
-    "tresc": "Utwórz dokument złożony z dwóch sekcji. Pierwsza sekcja (strona tytułowa) nie może posiadać numeru strony, natomiast druga sekcja musi zaczynać się od numeru 1."
+    "tresc": "Utwórz dokument złożony z dwóch sekcji. Pierwsza sekcja (strona tytułowa) nie może posiadać numeru strony, natomiast druga sekcja musi zaczynać się od numeru 1.",
+    "tytul": "Dwie sekcje: strona tytułowa bez numeru",
+    "poziom_karty": "wymagania podstawowe · ocena 3",
+    "tabela": [
+     [
+      "c2_podzial",
+      "Jak wstawiłeś podział sekcji",
+      ""
+     ],
+     [
+      "c2_numer",
+      "Jak ustawiłeś numerację od 1 w drugiej sekcji",
+      ""
+     ]
+    ],
+    "pytanie": "Dlaczego numer nie pojawia się na stronie tytułowej i skąd druga sekcja wie, że ma zacząć od 1",
+    "zrzut": "pierwsza i druga strona z numeracją"
    },
    {
     "nr": 3,
     "poziom": "Branżowe",
-    "tresc": "Opracuj dwustronicową instrukcję stanowiskową BHP dla wybranego urządzenia z Twojego zawodu (np. obrabiarek, podnośnika, pieca konwekcyjnego). Użyj tabel ostrzegawczych oraz podziału tekstu na dwie kolumny."
+    "tresc": "Opracuj dwustronicową instrukcję stanowiskową BHP dla wybranego urządzenia z Twojego zawodu (np. obrabiarek, podnośnika, pieca konwekcyjnego). Użyj tabel ostrzegawczych oraz podziału tekstu na dwie kolumny.",
+    "tytul": "Instrukcja stanowiskowa BHP",
+    "poziom_karty": "wymagania rozszerzające · ocena 4 · ćwiczenie branżowe",
+    "tabela": [
+     [
+      "c3_plik",
+      "Nazwa pliku z tym ćwiczeniem",
+      ""
+     ],
+     [
+      "c3_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ],
+     [
+      "c3_urzadzenie",
+      "Urządzenie, którego dotyczy instrukcja",
+      ""
+     ],
+     [
+      "c3_tabele",
+      "Co zawierają tabele ostrzegawcze",
+      ""
+     ]
+    ],
+    "pytanie": "Jak podzieliłeś tekst na dwie kolumny i jak wyróżniłeś ostrzeżenia",
+    "zrzut": "obie strony instrukcji"
    },
    {
     "nr": 4,
     "poziom": "Zaawansowane",
-    "tresc": "Stwórz rozbudowaną instrukcję obsługi wyrobu zawierającą stronę tytułową, automatyczny spis treści, nagłówki dwóch poziomów, zagnieżdżoną listę numerowaną oraz wyeksportowany plik PDF."
+    "tresc": "Stwórz rozbudowaną instrukcję obsługi wyrobu zawierającą stronę tytułową, automatyczny spis treści, nagłówki dwóch poziomów, zagnieżdżoną listę numerowaną oraz wyeksportowany plik PDF.",
+    "tytul": "Instrukcja obsługi ze spisem treści i PDF",
+    "poziom_karty": "wymagania dopełniające · ocena 5",
+    "tabela": [
+     [
+      "c4_plik",
+      "Nazwa pliku z tym ćwiczeniem",
+      ""
+     ],
+     [
+      "c4_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ],
+     [
+      "c4_wyrob",
+      "Wyrób, którego dotyczy instrukcja",
+      ""
+     ],
+     [
+      "c4_pdf",
+      "Nazwa wyeksportowanego pliku PDF",
+      ""
+     ]
+    ],
+    "pytanie": "Jak wygenerowałeś spis treści i jak sprawdziłeś, że po zmianach jest aktualny",
+    "zrzut": "strona tytułowa i spis treści"
    }
   ]
  },
@@ -84,22 +326,101 @@
    {
     "nr": 1,
     "poziom": "Podstawowe",
-    "tresc": "Wybierz szablon wizytówki w edytorze, wprowadź własne dane, logo oraz dopasuj kolorystykę do Twojego zawodu."
+    "tresc": "Wybierz szablon wizytówki w edytorze, wprowadź własne dane, logo oraz dopasuj kolorystykę do Twojego zawodu.",
+    "tytul": "Wizytówka z Twoimi danymi",
+    "poziom_karty": "wymagania konieczne · ocena 2",
+    "tabela": [
+     [
+      "c1_zawod",
+      "Zawód lub firma na wizytówce",
+      ""
+     ],
+     [
+      "c1_program",
+      "Edytor lub szablon, z którego korzystałeś",
+      ""
+     ]
+    ],
+    "pytanie": "Jakie kolory i elementy dobrałeś i dlaczego pasują do Twojego zawodu",
+    "zrzut": "gotowa wizytówka"
    },
    {
     "nr": 2,
     "poziom": "Średnio zaawansowane",
-    "tresc": "Utwórz w edytorze tekstu tabelę cennikową zawierającą 5 pozycji z wyliczoną kwotą brutto (z zastosowaniem prostego wzoru lub przeliczenia)."
+    "tresc": "Utwórz w edytorze tekstu tabelę cennikową zawierającą 5 pozycji z wyliczoną kwotą brutto (z zastosowaniem prostego wzoru lub przeliczenia).",
+    "tytul": "Cennik z kwotami brutto",
+    "poziom_karty": "wymagania podstawowe · ocena 3",
+    "tabela": [
+     [
+      "c2_formula",
+      "Wzór użyty do wyliczenia kwoty brutto",
+      "np. =C2*1,23"
+     ],
+     [
+      "c2_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ]
+    ],
+    "pytanie": "Jak policzyłeś kwoty brutto i jak sprawdziłeś, że wyniki są poprawne",
+    "zrzut": "tabela cennika z pięcioma pozycjami"
    },
    {
     "nr": 3,
     "poziom": "Branżowe",
-    "tresc": "Zaprojektuj dwustronną ulotkę reklamową formatu A5 dla swojego warsztatu/usługi. Użyj pól tekstowych, cennika oraz wstawianych zdjęć wyrobów."
+    "tresc": "Zaprojektuj dwustronną ulotkę reklamową formatu A5 dla swojego warsztatu/usługi. Użyj pól tekstowych, cennika oraz wstawianych zdjęć wyrobów.",
+    "tytul": "Dwustronna ulotka A5 dla warsztatu",
+    "poziom_karty": "wymagania rozszerzające · ocena 4 · ćwiczenie branżowe",
+    "tabela": [
+     [
+      "c3_plik",
+      "Nazwa pliku z tym ćwiczeniem",
+      ""
+     ],
+     [
+      "c3_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ],
+     [
+      "c3_usluga",
+      "Warsztat lub usługa na ulotce",
+      ""
+     ],
+     [
+      "c3_strony",
+      "Co jest na stronie 1, a co na stronie 2",
+      ""
+     ]
+    ],
+    "pytanie": "Jak rozmieściłeś pola tekstowe, cennik i zdjęcia oraz jak sprawdziłeś druk dwustronny",
+    "zrzut": "obie strony ulotki"
    },
    {
     "nr": 4,
     "poziom": "Zaawansowane",
-    "tresc": "Przygotuj kompletną ofertę handlową w formacie PDF zawierającą nagłówek firmowy, opis usługi, cennik tabelaryczny oraz wykres porównujący koszty eksploatacji."
+    "tresc": "Przygotuj kompletną ofertę handlową w formacie PDF zawierającą nagłówek firmowy, opis usługi, cennik tabelaryczny oraz wykres porównujący koszty eksploatacji.",
+    "tytul": "Oferta handlowa w PDF z wykresem kosztów",
+    "poziom_karty": "wymagania dopełniające · ocena 5",
+    "tabela": [
+     [
+      "c4_plik",
+      "Nazwa pliku z tym ćwiczeniem",
+      ""
+     ],
+     [
+      "c4_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ],
+     [
+      "c4_wykres",
+      "Co porównuje wykres kosztów eksploatacji",
+      ""
+     ]
+    ],
+    "pytanie": "Jak złożyłeś ofertę z elementów i jak wyeksportowałeś ją do PDF",
+    "zrzut": "oferta — widać nagłówek, opis, cennik i wykres"
    }
   ]
  },
@@ -110,22 +431,107 @@
    {
     "nr": 1,
     "poziom": "Podstawowe",
-    "tresc": "Wstaw obraz do dokumentu, użyj funkcji <em>Wstaw podpis</em> i sprawdź, czy dodanie drugiego obrazka powyżej automatycznie zmieni numerację."
+    "tytul": "Obraz z automatycznym podpisem",
+    "poziom_karty": "wymagania konieczne · ocena 2",
+    "tresc": "Wstaw do dokumentu obraz i opisz go funkcją <em>Wstaw podpis</em> (numer i tytuł rysunku).",
+    "tabela": [
+     [
+      "c1_podpis",
+      "Treść podpisu pod obrazem",
+      ""
+     ]
+    ],
+    "pytanie": "Jak wstawiłeś podpis i czym różni się on od zwykłego tekstu pod obrazem",
+    "zrzut": "obraz z podpisem „Rysunek 1…”"
+   },
+   {
+    "nr": 5,
+    "poziom": "Podstawowe",
+    "tytul": "Numeracja rysunków aktualizuje się sama",
+    "poziom_karty": "wymagania podstawowe · ocena 3",
+    "tresc": "Wstaw drugi obraz <strong>powyżej</strong> pierwszego i sprawdź, czy numeracja podpisów zmieniła się automatycznie.",
+    "tabela": [
+     [
+      "c5_numery",
+      "Numery podpisów przed i po wstawieniu drugiego obrazu",
+      "np. 1 → 2"
+     ]
+    ],
+    "pytanie": "Co zrobiłeś, żeby numery zaktualizowały się same (np. odświeżenie pól) i dlaczego to ważne",
+    "zrzut": "dwa obrazy z poprawnie ponumerowanymi podpisami"
    },
    {
     "nr": 2,
     "poziom": "Średnio zaawansowane",
-    "tresc": "Utwórz proste schematyczne rysunki wektorowe w edytorze i nałóż na nie 3 odnośniki z numerami pozycji. Zgrupuj obiekty."
+    "tytul": "Rysunek wektorowy z odnośnikami",
+    "poziom_karty": "wymagania rozszerzające · ocena 4",
+    "tresc": "Utwórz proste schematyczne rysunki wektorowe w edytorze i nałóż na nie 3 odnośniki z numerami pozycji. Zgrupuj obiekty.",
+    "tabela": [
+     [
+      "c2_pozycje",
+      "Co oznaczają odnośniki 1, 2 i 3",
+      ""
+     ]
+    ],
+    "pytanie": "Jak narysowałeś schemat i po co zgrupowałeś obiekty",
+    "zrzut": "rysunek z trzema odnośnikami"
    },
    {
     "nr": 3,
     "poziom": "Branżowe",
-    "tresc": "Przygotuj kartę techniczną wyrobu/maszyny ze swojego zawodu. Zamieść rysunek, tabelę parametrów technicznych oraz tabelę zestawieniową części (BOM)."
+    "tytul": "Karta techniczna wyrobu z Twojego zawodu",
+    "poziom_karty": "wymagania rozszerzające · ocena 4 · ćwiczenie branżowe",
+    "tresc": "Przygotuj kartę techniczną wyrobu/maszyny ze swojego zawodu. Zamieść rysunek, tabelę parametrów technicznych oraz tabelę zestawieniową części (BOM).",
+    "tabela": [
+     [
+      "c3_plik",
+      "Nazwa pliku z tym ćwiczeniem",
+      ""
+     ],
+     [
+      "c3_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ],
+     [
+      "c3_wyrob",
+      "Wyrób lub maszyna, którą opisujesz",
+      ""
+     ],
+     [
+      "c3_bom",
+      "Ile pozycji ma tabela zestawieniowa części (BOM)",
+      ""
+     ]
+    ],
+    "pytanie": "Skąd wziąłeś parametry techniczne i jak ułożyłeś kartę, żeby była czytelna",
+    "zrzut": "karta techniczna — rysunek, tabela parametrów i BOM"
    },
    {
     "nr": 4,
     "poziom": "Zaawansowane",
-    "tresc": "Stwórz 3-stronicową dokumentację techniczną zawierającą co najmniej 3 rysunki z odnośnikami, 2 tabele specyfikacji oraz wygenerowany automatyczny spis ilustracji i spis tabel."
+    "tytul": "Trzystronicowa dokumentacja ze spisami",
+    "poziom_karty": "wymagania dopełniające · ocena 5",
+    "tresc": "Stwórz 3-stronicową dokumentację techniczną zawierającą co najmniej 3 rysunki z odnośnikami, 2 tabele specyfikacji oraz wygenerowany automatyczny spis ilustracji i spis tabel.",
+    "tabela": [
+     [
+      "c4_plik",
+      "Nazwa pliku z tym ćwiczeniem",
+      ""
+     ],
+     [
+      "c4_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ],
+     [
+      "c4_liczby",
+      "Liczba rysunków i tabel w dokumentacji",
+      ""
+     ]
+    ],
+    "pytanie": "Jak wygenerowałeś spis ilustracji i spis tabel i jak sprawdziłeś, że są aktualne",
+    "zrzut": "strona ze spisem ilustracji i spisem tabel"
    }
   ]
  },
@@ -136,22 +542,116 @@
    {
     "nr": 1,
     "poziom": "Podstawowe",
-    "tresc": "Skopiuj prostą tabelę z cenami paliw lub materiałów ze strony internetowej do arkusza. Zamień ewentualne kropki na przecinki i nadaj kolumnie format walutowy."
+    "tresc": "Skopiuj prostą tabelę z cenami paliw lub materiałów ze strony internetowej do arkusza. Zamień ewentualne kropki na przecinki i nadaj kolumnie format walutowy.",
+    "tytul": "Tabela cen z internetu",
+    "poziom_karty": "wymagania konieczne · ocena 2",
+    "tabela": [
+     [
+      "c1_zrodlo",
+      "Strona, z której skopiowałeś tabelę",
+      "adres lub nazwa serwisu"
+     ],
+     [
+      "c1_problem",
+      "Co było nie tak po wklejeniu (np. kropki zamiast przecinków)",
+      ""
+     ]
+    ],
+    "pytanie": "Jak zamieniłeś kropki na przecinki i jak sprawdziłeś, że liczby są liczbami, a nie tekstem",
+    "zrzut": "tabela po oczyszczeniu — ceny w formacie walutowym, wyrównane do prawej"
    },
    {
     "nr": 2,
     "poziom": "Średnio zaawansowane",
-    "tresc": "Utwórz arkusz z cenami 5 surowców/części. Użyj funkcji <code>SUMA</code>, <code>ŚREDNIA</code>, <code>MIN</code> i <code>MAKS</code> do analizy ich wartości."
+    "tresc": "Utwórz arkusz z cenami 5 surowców/części. Użyj funkcji <code>SUMA</code>, <code>ŚREDNIA</code>, <code>MIN</code> i <code>MAKS</code> do analizy ich wartości.",
+    "tytul": "Pięć pozycji i funkcje",
+    "poziom_karty": "wymagania podstawowe · ocena 3",
+    "tabela": [
+     [
+      "c2_suma",
+      "Wynik funkcji SUMA",
+      ""
+     ],
+     [
+      "c2_srednia",
+      "Wynik funkcji ŚREDNIA",
+      ""
+     ],
+     [
+      "c2_min_maks",
+      "Wyniki MIN i MAKS (które pozycje to są)",
+      ""
+     ]
+    ],
+    "pytanie": "Którą pozycję uznajesz za najdroższą i najtańszą oraz jak to odczytałeś z arkusza",
+    "zrzut": "arkusz z formułami — widoczne funkcje SUMA, ŚREDNIA, MIN i MAKS"
    },
    {
     "nr": 3,
     "poziom": "Branżowe",
-    "tresc": "Pobierz z sieci aktualny cennik materiałów potrzebnych w Twoim zawodzie i przygotuj kosztorys wykonania konkretnej usługi dla klienta z uwzględnieniem narzutu robocizny."
+    "tresc": "Pobierz z sieci aktualny cennik materiałów potrzebnych w Twoim zawodzie i przygotuj kosztorys wykonania konkretnej usługi dla klienta z uwzględnieniem narzutu robocizny.",
+    "tytul": "Kosztorys usługi w Twoim zawodzie",
+    "poziom_karty": "wymagania rozszerzające · ocena 4",
+    "tabela": [
+     [
+      "c3_plik",
+      "Nazwa pliku z tym ćwiczeniem",
+      ""
+     ],
+     [
+      "c3_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ],
+     [
+      "c3_usluga",
+      "Usługa, którą wyceniasz",
+      ""
+     ],
+     [
+      "c3_zrodlo",
+      "Skąd wzięte ceny materiałów (strona, data)",
+      ""
+     ],
+     [
+      "c3_narzut",
+      "Narzut robocizny i suma brutto",
+      "np. 30%, 1 230,00 zł"
+     ]
+    ],
+    "pytanie": "Jak policzyłeś wartość pozycji, narzut robocizny i kwotę brutto — które formuły wpisałeś",
+    "zrzut": "kosztorys — widać pozycje, ilości, wartości, narzut i sumę"
    },
    {
     "nr": 4,
     "poziom": "Zaawansowane",
-    "tresc": "Zaimportuj tabelę danych statystycznych GUS dotyczących zatrudnienia lub produkcji, przelicz wartości procentowe i sporządź wykres kołowy z etykietami danych."
+    "tresc": "Zaimportuj tabelę danych statystycznych GUS dotyczących zatrudnienia lub produkcji, przelicz wartości procentowe i sporządź wykres kołowy z etykietami danych.",
+    "tytul": "Dane GUS i wykres kołowy",
+    "poziom_karty": "wymagania dopełniające · ocena 5",
+    "tabela": [
+     [
+      "c4_plik",
+      "Nazwa pliku z tym ćwiczeniem",
+      ""
+     ],
+     [
+      "c4_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ],
+     [
+      "c4_dane",
+      "Jakie dane GUS zaimportowałeś i z którego roku",
+      ""
+     ],
+     [
+      "c4_wniosek",
+      "Jeden wniosek z wykresu",
+      "np. największy udział ma …"
+     ]
+    ],
+    "pytanie": "Jak przeliczyłeś wartości na procenty i jak sprawdziłeś, że udziały dają razem 100%",
+    "zrzut": "wykres kołowy z etykietami danych i tabela, z której powstał"
    }
   ]
  },
@@ -162,22 +662,106 @@
    {
     "nr": 1,
     "poziom": "Podstawowe",
-    "tresc": "Przygotuj prosty arkusz przeliczający 5 kwot netto na kwoty brutto przy stałej stawce VAT 23% umieszczonej w zablokowanej komórce <code>$B$1</code>."
+    "tresc": "Przygotuj prosty arkusz przeliczający 5 kwot netto na kwoty brutto przy stałej stawce VAT 23% umieszczonej w zablokowanej komórce <code>$B$1</code>.",
+    "tytul": "Netto na brutto ze stałą stawką VAT",
+    "poziom_karty": "wymagania konieczne · ocena 2",
+    "tabela": [
+     [
+      "c1_formula",
+      "Formuła brutto wpisana w pierwszym wierszu",
+      "np. =A3*(1+$B$1)"
+     ],
+     [
+      "c1_vat",
+      "Stawka VAT w komórce B1",
+      ""
+     ]
+    ],
+    "pytanie": "Dlaczego adres B1 zapisałeś z dolarami i co by się stało po skopiowaniu formuły bez nich",
+    "zrzut": "arkusz z pięcioma kwotami netto i brutto — widać formułę z $B$1"
    },
    {
     "nr": 2,
     "poziom": "Średnio zaawansowane",
-    "tresc": "Utwórz listę rozwijaną ze stawkami VAT (23%, 8%, 5%, 0%) i napisz formułę wyliczającą kwotę podatku z użyciem funkcji <code>ZAOKR</code>."
+    "tresc": "Utwórz listę rozwijaną ze stawkami VAT (23%, 8%, 5%, 0%) i napisz formułę wyliczającą kwotę podatku z użyciem funkcji <code>ZAOKR</code>.",
+    "tytul": "Lista stawek VAT i zaokrąglanie",
+    "poziom_karty": "wymagania podstawowe · ocena 3",
+    "tabela": [
+     [
+      "c2_lista",
+      "Jak utworzyłeś listę rozwijaną",
+      "np. Dane → Poprawność danych"
+     ],
+     [
+      "c2_formula",
+      "Formuła kwoty podatku z ZAOKR",
+      ""
+     ]
+    ],
+    "pytanie": "Jak sprawdziłeś, że po zmianie stawki z listy kwota podatku przelicza się sama",
+    "zrzut": "lista rozwijana ze stawkami i wyliczony podatek zaokrąglony do groszy"
    },
    {
     "nr": 3,
     "poziom": "Branżowe",
-    "tresc": "Zaprojektuj kalkulator usługowy dla Twojej branży (np. koszt wymiany części, robocizna, dojazd). Zastosuj funkcję <code>JEŻELI</code> naliczającą 10% zniżki dla stałych klientów."
+    "tresc": "Zaprojektuj kalkulator usługowy dla Twojej branży (np. koszt wymiany części, robocizna, dojazd). Zastosuj funkcję <code>JEŻELI</code> naliczającą 10% zniżki dla stałych klientów.",
+    "tytul": "Kalkulator usług z rabatem",
+    "poziom_karty": "wymagania rozszerzające · ocena 4",
+    "tabela": [
+     [
+      "c3_plik",
+      "Nazwa pliku z tym ćwiczeniem",
+      ""
+     ],
+     [
+      "c3_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ],
+     [
+      "c3_usluga",
+      "Usługa, którą wycenia kalkulator",
+      "np. wymiana części + robocizna + dojazd"
+     ],
+     [
+      "c3_jezeli",
+      "Formuła z JEŻELI naliczająca 10% zniżki",
+      ""
+     ]
+    ],
+    "pytanie": "Jak sprawdziłeś kalkulator dla klienta stałego i dla nowego — jakie wyniki wyszły",
+    "zrzut": "kalkulator w dwóch wariantach: klient stały (ze zniżką) i nowy"
    },
    {
     "nr": 4,
     "poziom": "Zaawansowane",
-    "tresc": "Przygotuj arkusz symulacji finansowej zawierający dwa warianty wykonania usługi (Podstawowy i Premium), automatyczne wyliczenie podatku, marży zysku oraz wykres porównawczy obu wariantów."
+    "tresc": "Przygotuj arkusz symulacji finansowej zawierający dwa warianty wykonania usługi (Podstawowy i Premium), automatyczne wyliczenie podatku, marży zysku oraz wykres porównawczy obu wariantów.",
+    "tytul": "Symulacja: wariant Podstawowy i Premium",
+    "poziom_karty": "wymagania dopełniające · ocena 5",
+    "tabela": [
+     [
+      "c4_plik",
+      "Nazwa pliku z tym ćwiczeniem",
+      ""
+     ],
+     [
+      "c4_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ],
+     [
+      "c4_marza",
+      "Marża zysku w obu wariantach",
+      "w zł i w %"
+     ],
+     [
+      "c4_wniosek",
+      "Który wariant bardziej się opłaca i dlaczego",
+      ""
+     ]
+    ],
+    "pytanie": "Jak policzyłeś podatek i marżę oraz co pokazuje wykres porównawczy",
+    "zrzut": "symulacja z obu wariantów — tabela, podatek, marża i wykres porównawczy"
    }
   ]
  },
@@ -188,22 +772,106 @@
    {
     "nr": 1,
     "poziom": "Podstawowe",
-    "tresc": "Przygotuj 3-slajdową prezentację w oparciu o wbudowany szablon: slajd tytułowy, slajd ze zdjęciem i opisem oraz slajd kontaktowy."
+    "tresc": "Przygotuj 3-slajdową prezentację w oparciu o wbudowany szablon: slajd tytułowy, slajd ze zdjęciem i opisem oraz slajd kontaktowy.",
+    "tytul": "Trzy slajdy z szablonu",
+    "poziom_karty": "wymagania konieczne · ocena 2",
+    "tabela": [
+     [
+      "c1_szablon",
+      "Użyty szablon i program",
+      ""
+     ],
+     [
+      "c1_slajdy",
+      "Co jest na slajdach 1, 2 i 3",
+      "tytułowy · zdjęcie z opisem · kontakt"
+     ]
+    ],
+    "pytanie": "Co zmieniłeś w szablonie, żeby slajdy były czytelne (czcionka, kolory, ilość tekstu)",
+    "zrzut": "trzy slajdy obok siebie — widok sortowania slajdów"
    },
    {
     "nr": 2,
     "poziom": "Średnio zaawansowane",
-    "tresc": "Załóż bezpłatne konto w serwisie Canva lub Prezi i stwórz prezentację prezentującą zalety wybranego narzędzia lub technologii."
+    "tresc": "Załóż bezpłatne konto w serwisie Canva lub Prezi i stwórz prezentację prezentującą zalety wybranego narzędzia lub technologii.",
+    "tytul": "Prezentacja w Canvie lub Prezi",
+    "poziom_karty": "wymagania podstawowe · ocena 3",
+    "tabela": [
+     [
+      "c2_narzedzie",
+      "Narzędzie (Canva czy Prezi) i temat prezentacji",
+      ""
+     ],
+     [
+      "c2_link",
+      "Link do prezentacji",
+      "musi działać bez logowania"
+     ]
+    ],
+    "pytanie": "Jakie zalety narzędzia pokazałeś i czym to narzędzie różni się od zwykłego programu do slajdów",
+    "zrzut": "widok prezentacji w serwisie — widać kilka slajdów"
    },
    {
     "nr": 3,
     "poziom": "Branżowe",
-    "tresc": "Opracuj pełną, 5-slajdową prezentację oferty handlowej swojej wymarzonej firmy/warsztatu. Uwzględnij scenariusz, cennik, galerię i Wezwanie do Działania."
+    "tresc": "Opracuj pełną, 5-slajdową prezentację oferty handlowej swojej wymarzonej firmy/warsztatu. Uwzględnij scenariusz, cennik, galerię i Wezwanie do Działania.",
+    "tytul": "Oferta handlowa — 5 slajdów",
+    "poziom_karty": "wymagania rozszerzające · ocena 4",
+    "tabela": [
+     [
+      "c3_plik",
+      "Nazwa pliku z tym ćwiczeniem lub link",
+      ""
+     ],
+     [
+      "c3_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ],
+     [
+      "c3_firma",
+      "Nazwa firmy lub warsztatu i jej oferta",
+      ""
+     ],
+     [
+      "c3_cta",
+      "Wezwanie do działania na ostatnim slajdzie",
+      "np. Zadzwoń i umów wycenę"
+     ]
+    ],
+    "pytanie": "Jak ułożyłeś scenariusz pięciu slajdów i co zrobiłeś, żeby slajdy nie były przeładowane tekstem",
+    "zrzut": "pięć slajdów w widoku sortowania — tytułowy, problem, galeria, cennik, kontakt"
    },
    {
     "nr": 4,
     "poziom": "Zaawansowane",
-    "tresc": "Stwórz interaktywną prezentację w Prezi z wykorzystaniem struktur połączonych (Topics / Subtopics), osadzonym krótkim materiałem wideo oraz wyeksportowanym materiałem do druku dla słuchaczy."
+    "tresc": "Stwórz interaktywną prezentację w Prezi z wykorzystaniem struktur połączonych (Topics / Subtopics), osadzonym krótkim materiałem wideo oraz wyeksportowanym materiałem do druku dla słuchaczy.",
+    "tytul": "Prezi z połączonymi tematami i wideo",
+    "poziom_karty": "wymagania dopełniające · ocena 5",
+    "tabela": [
+     [
+      "c4_plik",
+      "Nazwa pliku z tym ćwiczeniem lub link",
+      ""
+     ],
+     [
+      "c4_program",
+      "Program, w którym to zrobiłeś",
+      ""
+     ],
+     [
+      "c4_tematy",
+      "Tematy i podtematy w prezentacji",
+      "np. 3 tematy, 6 podtematów"
+     ],
+     [
+      "c4_wideo",
+      "Co pokazuje osadzone wideo i ile trwa",
+      ""
+     ]
+    ],
+    "pytanie": "Jak połączyłeś tematy w ścieżkę pokazu i co zawiera materiał do druku dla słuchaczy",
+    "zrzut": "mapa prezentacji w Prezi — widać tematy i ich połączenia"
    }
   ]
  }

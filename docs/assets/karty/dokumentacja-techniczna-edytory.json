@@ -7,46 +7,95 @@
  "zadania": [
   {
    "nr": 1,
-   "tytul": "Ćwiczenie 1",
-   "poziom": "ocena 2–4 · od wymagań koniecznych do rozszerzających",
-   "polecenie": "Wstaw obraz do dokumentu, użyj funkcji <em>Wstaw podpis</em> i sprawdź, czy dodanie drugiego obrazka powyżej automatycznie zmieni numerację.",
+   "tytul": "Obraz z automatycznym podpisem",
+   "poziom": "wymagania konieczne · ocena 2",
+   "polecenie": "Wstaw do dokumentu obraz i opisz go funkcją <em>Wstaw podpis</em> (numer i tytuł rysunku).",
    "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "c1_podpis",
+       "Treść podpisu pod obrazem",
+       ""
+      ]
+     ]
+    },
     {
      "typ": "tekst",
      "id": "c1_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jak wstawiłeś podpis i czym różni się on od zwykłego tekstu pod obrazem"
     },
     {
      "typ": "zrzut",
      "id": "c1_zrzut",
-     "opis": "efekt ćwiczenia 1"
+     "opis": "obraz z podpisem „Rysunek 1…”"
     }
    ]
   },
   {
    "nr": 2,
-   "tytul": "Ćwiczenie 2",
-   "poziom": "ocena 4 · wymagania rozszerzające",
-   "polecenie": "Utwórz proste schematyczne rysunki wektorowe w edytorze i nałóż na nie 3 odnośniki z numerami pozycji. Zgrupuj obiekty.",
+   "tytul": "Numeracja rysunków aktualizuje się sama",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Wstaw drugi obraz <strong>powyżej</strong> pierwszego i sprawdź, czy numeracja podpisów zmieniła się automatycznie.",
    "pola": [
     {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "c5_numery",
+       "Numery podpisów przed i po wstawieniu drugiego obrazu",
+       "np. 1 → 2"
+      ]
+     ]
+    },
+    {
      "typ": "tekst",
-     "id": "c2_co",
+     "id": "c5_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Co zrobiłeś, żeby numery zaktualizowały się same (np. odświeżenie pól) i dlaczego to ważne"
     },
     {
      "typ": "zrzut",
-     "id": "c2_zrzut",
-     "opis": "efekt ćwiczenia 2"
+     "id": "c5_zrzut",
+     "opis": "dwa obrazy z poprawnie ponumerowanymi podpisami"
     }
    ]
   },
   {
    "nr": 3,
-   "tytul": "Ćwiczenie 3",
-   "poziom": "ocena 4 · wymagania rozszerzające, ćwiczenie branżowe",
+   "tytul": "Rysunek wektorowy z odnośnikami",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Utwórz proste schematyczne rysunki wektorowe w edytorze i nałóż na nie 3 odnośniki z numerami pozycji. Zgrupuj obiekty.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "c2_pozycje",
+       "Co oznaczają odnośniki 1, 2 i 3",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "c2_co",
+     "wiersze": 3,
+     "pytanie": "Jak narysowałeś schemat i po co zgrupowałeś obiekty"
+    },
+    {
+     "typ": "zrzut",
+     "id": "c2_zrzut",
+     "opis": "rysunek z trzema odnośnikami"
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Karta techniczna wyrobu z Twojego zawodu",
+   "poziom": "wymagania rozszerzające · ocena 4 · ćwiczenie branżowe",
    "polecenie": "Przygotuj kartę techniczną wyrobu/maszyny ze swojego zawodu. Zamieść rysunek, tabelę parametrów technicznych oraz tabelę zestawieniową części (BOM).",
    "pola": [
     {
@@ -61,6 +110,16 @@
        "c3_program",
        "Program, w którym to zrobiłeś",
        ""
+      ],
+      [
+       "c3_wyrob",
+       "Wyrób lub maszyna, którą opisujesz",
+       ""
+      ],
+      [
+       "c3_bom",
+       "Ile pozycji ma tabela zestawieniowa części (BOM)",
+       ""
       ]
      ]
     },
@@ -68,19 +127,19 @@
      "typ": "tekst",
      "id": "c3_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Skąd wziąłeś parametry techniczne i jak ułożyłeś kartę, żeby była czytelna"
     },
     {
      "typ": "zrzut",
      "id": "c3_zrzut",
-     "opis": "efekt ćwiczenia 3"
+     "opis": "karta techniczna — rysunek, tabela parametrów i BOM"
     }
    ]
   },
   {
-   "nr": 4,
-   "tytul": "Ćwiczenie 4",
-   "poziom": "ocena 5 · wymagania dopełniające",
+   "nr": 5,
+   "tytul": "Trzystronicowa dokumentacja ze spisami",
+   "poziom": "wymagania dopełniające · ocena 5",
    "polecenie": "Stwórz 3-stronicową dokumentację techniczną zawierającą co najmniej 3 rysunki z odnośnikami, 2 tabele specyfikacji oraz wygenerowany automatyczny spis ilustracji i spis tabel.",
    "pola": [
     {
@@ -95,6 +154,11 @@
        "c4_program",
        "Program, w którym to zrobiłeś",
        ""
+      ],
+      [
+       "c4_liczby",
+       "Liczba rysunków i tabel w dokumentacji",
+       ""
       ]
      ]
     },
@@ -102,17 +166,17 @@
      "typ": "tekst",
      "id": "c4_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jak wygenerowałeś spis ilustracji i spis tabel i jak sprawdziłeś, że są aktualne"
     },
     {
      "typ": "zrzut",
      "id": "c4_zrzut",
-     "opis": "efekt ćwiczenia 4"
+     "opis": "strona ze spisem ilustracji i spisem tabel"
     }
    ]
   },
   {
-   "nr": 5,
+   "nr": 6,
    "tytul": "Pliki projektu",
    "poziom": "",
    "polecenie": "Dołącz w ramce <strong>Załączniki</strong> pod kartą: dokument z dokumentacją (<code>.docx</code> albo <code>.odt</code>). Najwyżej 5 plików, razem do 10 MB. Plików nie trzeba wklejać do karty — jadą razem z nią po kliknięciu <strong>Wyślij do nauczyciela</strong>.",
@@ -135,7 +199,7 @@
    ]
   },
   {
-   "nr": 6,
+   "nr": 7,
    "tytul": "Co sprawiło kłopot",
    "poziom": "",
    "polecenie": "Krótko i szczerze — ta rubryka nie jest oceniana.",
@@ -145,26 +209,6 @@
      "id": "klopot",
      "wiersze": 3,
      "pytanie": "Co nie wyszło za pierwszym razem i jak sobie z tym poradziłeś"
-    }
-   ]
-  },
-  {
-   "nr": 7,
-   "tytul": "Samoocena",
-   "poziom": "",
-   "polecenie": "Wróć do <strong>kryteriów sukcesu</strong> na stronie tematu i odpowiedz krótko — ta rubryka nie jest oceniana.",
-   "pola": [
-    {
-     "typ": "tekst",
-     "id": "s_zaskoczenie",
-     "wiersze": 2,
-     "pytanie": "Co cię zaskoczyło albo czego nowego się dowiedziałeś o dokumentacji technicznej"
-    },
-    {
-     "typ": "tekst",
-     "id": "s_wniosek",
-     "wiersze": 2,
-     "pytanie": "Które kryteria sukcesu umiesz już bez pomocy, a które musisz jeszcze przećwiczyć"
     }
    ]
   }

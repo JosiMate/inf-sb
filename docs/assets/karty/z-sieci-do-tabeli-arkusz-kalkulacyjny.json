@@ -7,46 +7,81 @@
  "zadania": [
   {
    "nr": 1,
-   "tytul": "Ćwiczenie 1",
-   "poziom": "ćwiczenie podstawowe",
+   "tytul": "Tabela cen z internetu",
+   "poziom": "wymagania konieczne · ocena 2",
    "polecenie": "Skopiuj prostą tabelę z cenami paliw lub materiałów ze strony internetowej do arkusza. Zamień ewentualne kropki na przecinki i nadaj kolumnie format walutowy.",
    "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "c1_zrodlo",
+       "Strona, z której skopiowałeś tabelę",
+       "adres lub nazwa serwisu"
+      ],
+      [
+       "c1_problem",
+       "Co było nie tak po wklejeniu (np. kropki zamiast przecinków)",
+       ""
+      ]
+     ]
+    },
     {
      "typ": "tekst",
      "id": "c1_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jak zamieniłeś kropki na przecinki i jak sprawdziłeś, że liczby są liczbami, a nie tekstem"
     },
     {
      "typ": "zrzut",
      "id": "c1_zrzut",
-     "opis": "efekt ćwiczenia 1"
+     "opis": "tabela po oczyszczeniu — ceny w formacie walutowym, wyrównane do prawej"
     }
    ]
   },
   {
    "nr": 2,
-   "tytul": "Ćwiczenie 2",
-   "poziom": "ćwiczenie średnio zaawansowane",
+   "tytul": "Pięć pozycji i funkcje",
+   "poziom": "wymagania podstawowe · ocena 3",
    "polecenie": "Utwórz arkusz z cenami 5 surowców/części. Użyj funkcji <code>SUMA</code>, <code>ŚREDNIA</code>, <code>MIN</code> i <code>MAKS</code> do analizy ich wartości.",
    "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "c2_suma",
+       "Wynik funkcji SUMA",
+       ""
+      ],
+      [
+       "c2_srednia",
+       "Wynik funkcji ŚREDNIA",
+       ""
+      ],
+      [
+       "c2_min_maks",
+       "Wyniki MIN i MAKS (które pozycje to są)",
+       ""
+      ]
+     ]
+    },
     {
      "typ": "tekst",
      "id": "c2_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Którą pozycję uznajesz za najdroższą i najtańszą oraz jak to odczytałeś z arkusza"
     },
     {
      "typ": "zrzut",
      "id": "c2_zrzut",
-     "opis": "efekt ćwiczenia 2"
+     "opis": "arkusz z formułami — widoczne funkcje SUMA, ŚREDNIA, MIN i MAKS"
     }
    ]
   },
   {
    "nr": 3,
-   "tytul": "Ćwiczenie 3",
-   "poziom": "ćwiczenie branżowe",
+   "tytul": "Kosztorys usługi w Twoim zawodzie",
+   "poziom": "wymagania rozszerzające · ocena 4",
    "polecenie": "Pobierz z sieci aktualny cennik materiałów potrzebnych w Twoim zawodzie i przygotuj kosztorys wykonania konkretnej usługi dla klienta z uwzględnieniem narzutu robocizny.",
    "pola": [
     {
@@ -61,6 +96,21 @@
        "c3_program",
        "Program, w którym to zrobiłeś",
        ""
+      ],
+      [
+       "c3_usluga",
+       "Usługa, którą wyceniasz",
+       ""
+      ],
+      [
+       "c3_zrodlo",
+       "Skąd wzięte ceny materiałów (strona, data)",
+       ""
+      ],
+      [
+       "c3_narzut",
+       "Narzut robocizny i suma brutto",
+       "np. 30%, 1 230,00 zł"
       ]
      ]
     },
@@ -68,19 +118,19 @@
      "typ": "tekst",
      "id": "c3_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jak policzyłeś wartość pozycji, narzut robocizny i kwotę brutto — które formuły wpisałeś"
     },
     {
      "typ": "zrzut",
      "id": "c3_zrzut",
-     "opis": "efekt ćwiczenia 3"
+     "opis": "kosztorys — widać pozycje, ilości, wartości, narzut i sumę"
     }
    ]
   },
   {
    "nr": 4,
-   "tytul": "Ćwiczenie 4",
-   "poziom": "ćwiczenie zaawansowane",
+   "tytul": "Dane GUS i wykres kołowy",
+   "poziom": "wymagania dopełniające · ocena 5",
    "polecenie": "Zaimportuj tabelę danych statystycznych GUS dotyczących zatrudnienia lub produkcji, przelicz wartości procentowe i sporządź wykres kołowy z etykietami danych.",
    "pola": [
     {
@@ -95,6 +145,16 @@
        "c4_program",
        "Program, w którym to zrobiłeś",
        ""
+      ],
+      [
+       "c4_dane",
+       "Jakie dane GUS zaimportowałeś i z którego roku",
+       ""
+      ],
+      [
+       "c4_wniosek",
+       "Jeden wniosek z wykresu",
+       "np. największy udział ma …"
       ]
      ]
     },
@@ -102,12 +162,12 @@
      "typ": "tekst",
      "id": "c4_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jak przeliczyłeś wartości na procenty i jak sprawdziłeś, że udziały dają razem 100%"
     },
     {
      "typ": "zrzut",
      "id": "c4_zrzut",
-     "opis": "efekt ćwiczenia 4"
+     "opis": "wykres kołowy z etykietami danych i tabela, z której powstał"
     }
    ]
   },

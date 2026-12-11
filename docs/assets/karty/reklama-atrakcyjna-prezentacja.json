@@ -7,46 +7,76 @@
  "zadania": [
   {
    "nr": 1,
-   "tytul": "Ćwiczenie 1",
-   "poziom": "ćwiczenie podstawowe",
+   "tytul": "Trzy slajdy z szablonu",
+   "poziom": "wymagania konieczne · ocena 2",
    "polecenie": "Przygotuj 3-slajdową prezentację w oparciu o wbudowany szablon: slajd tytułowy, slajd ze zdjęciem i opisem oraz slajd kontaktowy.",
    "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "c1_szablon",
+       "Użyty szablon i program",
+       ""
+      ],
+      [
+       "c1_slajdy",
+       "Co jest na slajdach 1, 2 i 3",
+       "tytułowy · zdjęcie z opisem · kontakt"
+      ]
+     ]
+    },
     {
      "typ": "tekst",
      "id": "c1_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Co zmieniłeś w szablonie, żeby slajdy były czytelne (czcionka, kolory, ilość tekstu)"
     },
     {
      "typ": "zrzut",
      "id": "c1_zrzut",
-     "opis": "efekt ćwiczenia 1"
+     "opis": "trzy slajdy obok siebie — widok sortowania slajdów"
     }
    ]
   },
   {
    "nr": 2,
-   "tytul": "Ćwiczenie 2",
-   "poziom": "ćwiczenie średnio zaawansowane",
+   "tytul": "Prezentacja w Canvie lub Prezi",
+   "poziom": "wymagania podstawowe · ocena 3",
    "polecenie": "Załóż bezpłatne konto w serwisie Canva lub Prezi i stwórz prezentację prezentującą zalety wybranego narzędzia lub technologii.",
    "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "c2_narzedzie",
+       "Narzędzie (Canva czy Prezi) i temat prezentacji",
+       ""
+      ],
+      [
+       "c2_link",
+       "Link do prezentacji",
+       "musi działać bez logowania"
+      ]
+     ]
+    },
     {
      "typ": "tekst",
      "id": "c2_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jakie zalety narzędzia pokazałeś i czym to narzędzie różni się od zwykłego programu do slajdów"
     },
     {
      "typ": "zrzut",
      "id": "c2_zrzut",
-     "opis": "efekt ćwiczenia 2"
+     "opis": "widok prezentacji w serwisie — widać kilka slajdów"
     }
    ]
   },
   {
    "nr": 3,
-   "tytul": "Ćwiczenie 3",
-   "poziom": "ćwiczenie branżowe",
+   "tytul": "Oferta handlowa — 5 slajdów",
+   "poziom": "wymagania rozszerzające · ocena 4",
    "polecenie": "Opracuj pełną, 5-slajdową prezentację oferty handlowej swojej wymarzonej firmy/warsztatu. Uwzględnij scenariusz, cennik, galerię i Wezwanie do Działania.",
    "pola": [
     {
@@ -54,13 +84,23 @@
      "wiersze": [
       [
        "c3_plik",
-       "Nazwa pliku z tym ćwiczeniem",
+       "Nazwa pliku z tym ćwiczeniem lub link",
        ""
       ],
       [
        "c3_program",
        "Program, w którym to zrobiłeś",
        ""
+      ],
+      [
+       "c3_firma",
+       "Nazwa firmy lub warsztatu i jej oferta",
+       ""
+      ],
+      [
+       "c3_cta",
+       "Wezwanie do działania na ostatnim slajdzie",
+       "np. Zadzwoń i umów wycenę"
       ]
      ]
     },
@@ -68,19 +108,19 @@
      "typ": "tekst",
      "id": "c3_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jak ułożyłeś scenariusz pięciu slajdów i co zrobiłeś, żeby slajdy nie były przeładowane tekstem"
     },
     {
      "typ": "zrzut",
      "id": "c3_zrzut",
-     "opis": "efekt ćwiczenia 3"
+     "opis": "pięć slajdów w widoku sortowania — tytułowy, problem, galeria, cennik, kontakt"
     }
    ]
   },
   {
    "nr": 4,
-   "tytul": "Ćwiczenie 4",
-   "poziom": "ćwiczenie zaawansowane",
+   "tytul": "Prezi z połączonymi tematami i wideo",
+   "poziom": "wymagania dopełniające · ocena 5",
    "polecenie": "Stwórz interaktywną prezentację w Prezi z wykorzystaniem struktur połączonych (Topics / Subtopics), osadzonym krótkim materiałem wideo oraz wyeksportowanym materiałem do druku dla słuchaczy.",
    "pola": [
     {
@@ -88,12 +128,22 @@
      "wiersze": [
       [
        "c4_plik",
-       "Nazwa pliku z tym ćwiczeniem",
+       "Nazwa pliku z tym ćwiczeniem lub link",
        ""
       ],
       [
        "c4_program",
        "Program, w którym to zrobiłeś",
+       ""
+      ],
+      [
+       "c4_tematy",
+       "Tematy i podtematy w prezentacji",
+       "np. 3 tematy, 6 podtematów"
+      ],
+      [
+       "c4_wideo",
+       "Co pokazuje osadzone wideo i ile trwa",
        ""
       ]
      ]
@@ -102,12 +152,12 @@
      "typ": "tekst",
      "id": "c4_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jak połączyłeś tematy w ścieżkę pokazu i co zawiera materiał do druku dla słuchaczy"
     },
     {
      "typ": "zrzut",
      "id": "c4_zrzut",
-     "opis": "efekt ćwiczenia 4"
+     "opis": "mapa prezentacji w Prezi — widać tematy i ich połączenia"
     }
    ]
   },

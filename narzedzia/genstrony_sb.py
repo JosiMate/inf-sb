@@ -1183,22 +1183,25 @@ def karta_tematu(slug):
     """Karta projektu przy temacie: cztery ćwiczenia ze strony, pliki, kłopoty."""
     dane = KARTY_TEMATOW[slug]
     zadania = []
-    for c in dane["cwiczenia"]:
-        n = c["nr"]
+    for lp_zad, c in enumerate(dane["cwiczenia"], 1):
+        n = c["nr"]  # numer w id pól — nie zmieniać
         pola = []
-        if n >= 3:
+        if c.get("tabela"):
+            pola.append({"typ": "tabela", "wiersze": c["tabela"]})
+        elif n >= 3:
             pola.append({"typ": "tabela", "wiersze": [
                 [f"c{n}_plik", "Nazwa pliku z tym ćwiczeniem", ""],
                 [f"c{n}_program", "Program, w którym to zrobiłeś", ""],
             ]})
         pola += [
             {"typ": "tekst", "id": f"c{n}_co", "wiersze": 3,
-             "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"},
-            {"typ": "zrzut", "id": f"c{n}_zrzut", "opis": f"efekt ćwiczenia {n}"},
+             "pytanie": c.get("pytanie", "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś")},
+            {"typ": "zrzut", "id": f"c{n}_zrzut", "opis": c.get("zrzut", f"efekt ćwiczenia {n}")},
         ]
-        zadania.append({"nr": n, "tytul": f"Ćwiczenie {n}", "poziom": f"ćwiczenie {c['poziom'].lower()}",
+        zadania.append({"nr": lp_zad, "tytul": c.get("tytul", f"Ćwiczenie {n}"),
+                        "poziom": c.get("poziom_karty", f"ćwiczenie {c['poziom'].lower()}"),
                         "polecenie": c["tresc"], "pola": pola})
-    zadania += zadania_koncowe(5, dane["pliki"])
+    zadania += zadania_koncowe(len(zadania) + 1, dane["pliki"])
     t = temat_po_lp(dane["lp"])
     return {"id": f"inf-sb-{slug}", "tytul": t["tytul"], "przedmiot": PRZEDMIOT,
             "klasa": "1W", "sufiks": f"INF-SB-T{dane['lp']}", "zadania": zadania}
@@ -1207,7 +1210,7 @@ def karta_tematu(slug):
 def karta_wizualizacji():
     """Temat 12: uchwyt na śrubokręty w Tinkercadzie (ćwiczenia ze strony tematu)."""
     zadania = [
-        {"nr": 1, "tytul": "Ćwiczenia 1–2. Podstawa z czterema otworami",
+        {"nr": 1, "tytul": "Podstawa z czterema otworami",
          "poziom": "wymagania konieczne i podstawowe · oceny 2–3",
          "polecenie": "Podstawa <strong>120 × 40 × 15 mm</strong> i cztery otwory na wylot "
                       "<strong>Ø 10 mm</strong> co <strong>25 mm</strong>, pierwszy 22,5 mm od lewej krawędzi. "
@@ -1222,7 +1225,7 @@ def karta_wizualizacji():
               "pytanie": "Jak ustawiłeś otwory w równych odstępach — jakich narzędzi użyłeś"},
              {"typ": "zrzut", "id": "w1_zrzut", "opis": "model z góry — widać cztery otwory"},
          ]},
-        {"nr": 2, "tytul": "Ćwiczenie 3. Ściana do przykręcenia",
+        {"nr": 2, "tytul": "Ściana do przykręcenia",
          "poziom": "wymagania rozszerzające · ocena 4",
          "polecenie": "Ścianka <strong>120 × 4 × 50 mm</strong> z tyłu podstawy i dwa otwory na wkręty "
                       "<strong>Ø 4 mm</strong>, 15 mm od bocznych krawędzi i 40 mm nad dołem. "
@@ -1236,7 +1239,7 @@ def karta_wizualizacji():
               "pytanie": "Jak obróciłeś i ustawiłeś otwory na wkręty"},
              {"typ": "zrzut", "id": "w3_zrzut", "opis": "model od tyłu — widać ściankę z otworami na wkręty"},
          ]},
-        {"nr": 3, "tytul": "Ćwiczenie 4. Uchwyt do Twojego narzędzia",
+        {"nr": 3, "tytul": "Uchwyt do Twojego narzędzia",
          "poziom": "wymagania dopełniające · ocena 5",
          "polecenie": "Uchwyt albo organizer na narzędzie z Twojego zawodu: otwór lub wycięcie dopasowane "
                       "do zmierzonego narzędzia z zapasem 1 mm i napis z Twoim numerem wycięty na 1 mm w głąb.",

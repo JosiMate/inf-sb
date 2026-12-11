@@ -7,46 +7,76 @@
  "zadania": [
   {
    "nr": 1,
-   "tytul": "Ćwiczenie 1",
-   "poziom": "ćwiczenie podstawowe",
+   "tytul": "Netto na brutto ze stałą stawką VAT",
+   "poziom": "wymagania konieczne · ocena 2",
    "polecenie": "Przygotuj prosty arkusz przeliczający 5 kwot netto na kwoty brutto przy stałej stawce VAT 23% umieszczonej w zablokowanej komórce <code>$B$1</code>.",
    "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "c1_formula",
+       "Formuła brutto wpisana w pierwszym wierszu",
+       "np. =A3*(1+$B$1)"
+      ],
+      [
+       "c1_vat",
+       "Stawka VAT w komórce B1",
+       ""
+      ]
+     ]
+    },
     {
      "typ": "tekst",
      "id": "c1_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Dlaczego adres B1 zapisałeś z dolarami i co by się stało po skopiowaniu formuły bez nich"
     },
     {
      "typ": "zrzut",
      "id": "c1_zrzut",
-     "opis": "efekt ćwiczenia 1"
+     "opis": "arkusz z pięcioma kwotami netto i brutto — widać formułę z $B$1"
     }
    ]
   },
   {
    "nr": 2,
-   "tytul": "Ćwiczenie 2",
-   "poziom": "ćwiczenie średnio zaawansowane",
+   "tytul": "Lista stawek VAT i zaokrąglanie",
+   "poziom": "wymagania podstawowe · ocena 3",
    "polecenie": "Utwórz listę rozwijaną ze stawkami VAT (23%, 8%, 5%, 0%) i napisz formułę wyliczającą kwotę podatku z użyciem funkcji <code>ZAOKR</code>.",
    "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "c2_lista",
+       "Jak utworzyłeś listę rozwijaną",
+       "np. Dane → Poprawność danych"
+      ],
+      [
+       "c2_formula",
+       "Formuła kwoty podatku z ZAOKR",
+       ""
+      ]
+     ]
+    },
     {
      "typ": "tekst",
      "id": "c2_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jak sprawdziłeś, że po zmianie stawki z listy kwota podatku przelicza się sama"
     },
     {
      "typ": "zrzut",
      "id": "c2_zrzut",
-     "opis": "efekt ćwiczenia 2"
+     "opis": "lista rozwijana ze stawkami i wyliczony podatek zaokrąglony do groszy"
     }
    ]
   },
   {
    "nr": 3,
-   "tytul": "Ćwiczenie 3",
-   "poziom": "ćwiczenie branżowe",
+   "tytul": "Kalkulator usług z rabatem",
+   "poziom": "wymagania rozszerzające · ocena 4",
    "polecenie": "Zaprojektuj kalkulator usługowy dla Twojej branży (np. koszt wymiany części, robocizna, dojazd). Zastosuj funkcję <code>JEŻELI</code> naliczającą 10% zniżki dla stałych klientów.",
    "pola": [
     {
@@ -61,6 +91,16 @@
        "c3_program",
        "Program, w którym to zrobiłeś",
        ""
+      ],
+      [
+       "c3_usluga",
+       "Usługa, którą wycenia kalkulator",
+       "np. wymiana części + robocizna + dojazd"
+      ],
+      [
+       "c3_jezeli",
+       "Formuła z JEŻELI naliczająca 10% zniżki",
+       ""
       ]
      ]
     },
@@ -68,19 +108,19 @@
      "typ": "tekst",
      "id": "c3_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jak sprawdziłeś kalkulator dla klienta stałego i dla nowego — jakie wyniki wyszły"
     },
     {
      "typ": "zrzut",
      "id": "c3_zrzut",
-     "opis": "efekt ćwiczenia 3"
+     "opis": "kalkulator w dwóch wariantach: klient stały (ze zniżką) i nowy"
     }
    ]
   },
   {
    "nr": 4,
-   "tytul": "Ćwiczenie 4",
-   "poziom": "ćwiczenie zaawansowane",
+   "tytul": "Symulacja: wariant Podstawowy i Premium",
+   "poziom": "wymagania dopełniające · ocena 5",
    "polecenie": "Przygotuj arkusz symulacji finansowej zawierający dwa warianty wykonania usługi (Podstawowy i Premium), automatyczne wyliczenie podatku, marży zysku oraz wykres porównawczy obu wariantów.",
    "pola": [
     {
@@ -95,6 +135,16 @@
        "c4_program",
        "Program, w którym to zrobiłeś",
        ""
+      ],
+      [
+       "c4_marza",
+       "Marża zysku w obu wariantach",
+       "w zł i w %"
+      ],
+      [
+       "c4_wniosek",
+       "Który wariant bardziej się opłaca i dlaczego",
+       ""
       ]
      ]
     },
@@ -102,12 +152,12 @@
      "typ": "tekst",
      "id": "c4_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jak policzyłeś podatek i marżę oraz co pokazuje wykres porównawczy"
     },
     {
      "typ": "zrzut",
      "id": "c4_zrzut",
-     "opis": "efekt ćwiczenia 4"
+     "opis": "symulacja z obu wariantów — tabela, podatek, marża i wykres porównawczy"
     }
    ]
   },

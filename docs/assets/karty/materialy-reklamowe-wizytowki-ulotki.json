@@ -7,46 +7,76 @@
  "zadania": [
   {
    "nr": 1,
-   "tytul": "Ćwiczenie 1",
-   "poziom": "ćwiczenie podstawowe",
+   "tytul": "Wizytówka z Twoimi danymi",
+   "poziom": "wymagania konieczne · ocena 2",
    "polecenie": "Wybierz szablon wizytówki w edytorze, wprowadź własne dane, logo oraz dopasuj kolorystykę do Twojego zawodu.",
    "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "c1_zawod",
+       "Zawód lub firma na wizytówce",
+       ""
+      ],
+      [
+       "c1_program",
+       "Edytor lub szablon, z którego korzystałeś",
+       ""
+      ]
+     ]
+    },
     {
      "typ": "tekst",
      "id": "c1_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jakie kolory i elementy dobrałeś i dlaczego pasują do Twojego zawodu"
     },
     {
      "typ": "zrzut",
      "id": "c1_zrzut",
-     "opis": "efekt ćwiczenia 1"
+     "opis": "gotowa wizytówka"
     }
    ]
   },
   {
    "nr": 2,
-   "tytul": "Ćwiczenie 2",
-   "poziom": "ćwiczenie średnio zaawansowane",
+   "tytul": "Cennik z kwotami brutto",
+   "poziom": "wymagania podstawowe · ocena 3",
    "polecenie": "Utwórz w edytorze tekstu tabelę cennikową zawierającą 5 pozycji z wyliczoną kwotą brutto (z zastosowaniem prostego wzoru lub przeliczenia).",
    "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "c2_formula",
+       "Wzór użyty do wyliczenia kwoty brutto",
+       "np. =C2*1,23"
+      ],
+      [
+       "c2_program",
+       "Program, w którym to zrobiłeś",
+       ""
+      ]
+     ]
+    },
     {
      "typ": "tekst",
      "id": "c2_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jak policzyłeś kwoty brutto i jak sprawdziłeś, że wyniki są poprawne"
     },
     {
      "typ": "zrzut",
      "id": "c2_zrzut",
-     "opis": "efekt ćwiczenia 2"
+     "opis": "tabela cennika z pięcioma pozycjami"
     }
    ]
   },
   {
    "nr": 3,
-   "tytul": "Ćwiczenie 3",
-   "poziom": "ćwiczenie branżowe",
+   "tytul": "Dwustronna ulotka A5 dla warsztatu",
+   "poziom": "wymagania rozszerzające · ocena 4 · ćwiczenie branżowe",
    "polecenie": "Zaprojektuj dwustronną ulotkę reklamową formatu A5 dla swojego warsztatu/usługi. Użyj pól tekstowych, cennika oraz wstawianych zdjęć wyrobów.",
    "pola": [
     {
@@ -61,6 +91,16 @@
        "c3_program",
        "Program, w którym to zrobiłeś",
        ""
+      ],
+      [
+       "c3_usluga",
+       "Warsztat lub usługa na ulotce",
+       ""
+      ],
+      [
+       "c3_strony",
+       "Co jest na stronie 1, a co na stronie 2",
+       ""
       ]
      ]
     },
@@ -68,19 +108,19 @@
      "typ": "tekst",
      "id": "c3_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jak rozmieściłeś pola tekstowe, cennik i zdjęcia oraz jak sprawdziłeś druk dwustronny"
     },
     {
      "typ": "zrzut",
      "id": "c3_zrzut",
-     "opis": "efekt ćwiczenia 3"
+     "opis": "obie strony ulotki"
     }
    ]
   },
   {
    "nr": 4,
-   "tytul": "Ćwiczenie 4",
-   "poziom": "ćwiczenie zaawansowane",
+   "tytul": "Oferta handlowa w PDF z wykresem kosztów",
+   "poziom": "wymagania dopełniające · ocena 5",
    "polecenie": "Przygotuj kompletną ofertę handlową w formacie PDF zawierającą nagłówek firmowy, opis usługi, cennik tabelaryczny oraz wykres porównujący koszty eksploatacji.",
    "pola": [
     {
@@ -95,6 +135,11 @@
        "c4_program",
        "Program, w którym to zrobiłeś",
        ""
+      ],
+      [
+       "c4_wykres",
+       "Co porównuje wykres kosztów eksploatacji",
+       ""
       ]
      ]
     },
@@ -102,12 +147,12 @@
      "typ": "tekst",
      "id": "c4_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jak złożyłeś ofertę z elementów i jak wyeksportowałeś ją do PDF"
     },
     {
      "typ": "zrzut",
      "id": "c4_zrzut",
-     "opis": "efekt ćwiczenia 4"
+     "opis": "oferta — widać nagłówek, opis, cennik i wykres"
     }
    ]
   },

@@ -7,46 +7,76 @@
  "zadania": [
   {
    "nr": 1,
-   "tytul": "Ćwiczenie 1",
-   "poziom": "ćwiczenie podstawowe",
+   "tytul": "Dwie warstwy: tło i zdjęcie wyrobu",
+   "poziom": "wymagania konieczne · ocena 2",
    "polecenie": "Utwórz prosty dokument z dwoma warstwami: tłem jednokolorowym oraz wyciętym prostokątnym zdjęciem wyrobu branżowego. Dodaj prosty napis z nazwą firmy.",
    "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "c1_warstwy",
+       "Nazwy warstw w dokumencie od dołu do góry",
+       "np. tło, wyrób, napis"
+      ],
+      [
+       "c1_program",
+       "Program, w którym to zrobiłeś",
+       ""
+      ]
+     ]
+    },
     {
      "typ": "tekst",
      "id": "c1_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jak wyciąłeś prostokątne zdjęcie i jak ustawiłeś napis z nazwą firmy"
     },
     {
      "typ": "zrzut",
      "id": "c1_zrzut",
-     "opis": "efekt ćwiczenia 1"
+     "opis": "panel warstw i gotowy dokument"
     }
    ]
   },
   {
    "nr": 2,
-   "tytul": "Ćwiczenie 2",
-   "poziom": "ćwiczenie średnio zaawansowane",
+   "tytul": "Wycięty produkt na tle plenerowym z cieniem",
+   "poziom": "wymagania podstawowe · ocena 3",
    "polecenie": "Wytnij za pomocą <em>Różdżki</em> lub <em>Lasso</em> skomplikowany produkt ze zdjęcia z niejednolitym tłem i wklej go na plenerowe tło reklamowe. Dodaj cień pod obiektem.",
    "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "c2_narzedzie",
+       "Narzędzie zaznaczania (Różdżka czy Lasso) i dlaczego",
+       ""
+      ],
+      [
+       "c2_program",
+       "Program, w którym to zrobiłeś",
+       ""
+      ]
+     ]
+    },
     {
      "typ": "tekst",
      "id": "c2_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jak poprawiłeś krawędzie wycięcia i jak zrobiłeś cień pod obiektem"
     },
     {
      "typ": "zrzut",
      "id": "c2_zrzut",
-     "opis": "efekt ćwiczenia 2"
+     "opis": "produkt na nowym tle — widać cień"
     }
    ]
   },
   {
    "nr": 3,
-   "tytul": "Ćwiczenie 3",
-   "poziom": "ćwiczenie branżowe",
+   "tytul": "Grafika promocyjna dla portalu społecznościowego",
+   "poziom": "wymagania rozszerzające · ocena 4 · ćwiczenie branżowe",
    "polecenie": "Przygotuj grafikę promocyjną na portal społecznościowy przedstawiającą produkt lub usługę z Twojej branży (np. naprawa auta, mebel na wymiar, usługa fryzjerska/gastronomiczna). Użyj tekstu, logo i ozdobnej ramki.",
    "pola": [
     {
@@ -61,6 +91,16 @@
        "c3_program",
        "Program, w którym to zrobiłeś",
        ""
+      ],
+      [
+       "c3_produkt",
+       "Produkt lub usługa z Twojej branży",
+       ""
+      ],
+      [
+       "c3_format",
+       "Rozmiar grafiki w pikselach",
+       "np. 1080 × 1080"
       ]
      ]
     },
@@ -68,19 +108,19 @@
      "typ": "tekst",
      "id": "c3_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jak ułożyłeś tekst, logo i ramkę, żeby grafika była czytelna na telefonie"
     },
     {
      "typ": "zrzut",
      "id": "c3_zrzut",
-     "opis": "efekt ćwiczenia 3"
+     "opis": "gotowa grafika promocyjna"
     }
    ]
   },
   {
    "nr": 4,
-   "tytul": "Ćwiczenie 4",
-   "poziom": "ćwiczenie zaawansowane",
+   "tytul": "Przenikanie dwóch zdjęć maską warstwy",
+   "poziom": "wymagania dopełniające · ocena 5",
    "polecenie": "Zastosuj maskę warstwy (Layer Mask) oraz gradient do łagodnego przejścia (przenikania) dwóch zdjęć tła w projekcie reklamowym.",
    "pola": [
     {
@@ -95,6 +135,11 @@
        "c4_program",
        "Program, w którym to zrobiłeś",
        ""
+      ],
+      [
+       "c4_zdjecia",
+       "Jakie dwa zdjęcia tła połączyłeś",
+       ""
       ]
      ]
     },
@@ -102,12 +147,12 @@
      "typ": "tekst",
      "id": "c4_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jak zastosowałeś maskę i gradient oraz jak poprawiłeś miejsce przejścia"
     },
     {
      "typ": "zrzut",
      "id": "c4_zrzut",
-     "opis": "efekt ćwiczenia 4"
+     "opis": "projekt z płynnym przejściem między zdjęciami i panel warstw z maską"
     }
    ]
   },

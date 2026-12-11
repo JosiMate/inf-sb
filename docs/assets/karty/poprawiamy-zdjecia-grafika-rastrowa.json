@@ -7,46 +7,76 @@
  "zadania": [
   {
    "nr": 1,
-   "tytul": "Ćwiczenie 1",
-   "poziom": "ćwiczenie podstawowe",
+   "tytul": "Kadrowanie i prostowanie horyzontu",
+   "poziom": "wymagania konieczne · ocena 2",
    "polecenie": "Otwórz w edytorze chmurowym przechylone zdjęcie i skoryguj jego kadrowanie oraz prostoliniowość horyzontu.",
    "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "c1_edytor",
+       "Edytor, w którym pracowałeś",
+       ""
+      ],
+      [
+       "c1_kat",
+       "O ile stopni obróciłeś zdjęcie",
+       ""
+      ]
+     ]
+    },
     {
      "typ": "tekst",
      "id": "c1_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jak znalazłeś poziom horyzontu i co przyciąłeś"
     },
     {
      "typ": "zrzut",
      "id": "c1_zrzut",
-     "opis": "efekt ćwiczenia 1"
+     "opis": "zdjęcie przed i po"
     }
    ]
   },
   {
    "nr": 2,
-   "tytul": "Ćwiczenie 2",
-   "poziom": "ćwiczenie średnio zaawansowane",
+   "tytul": "Rozjaśnienie niedoświetlonego zdjęcia",
+   "poziom": "wymagania podstawowe · ocena 3",
    "polecenie": "Za pomocą narzędzi korekcji tonalnej (<em>Poziomy</em> lub <em>Jasność/Kontrast</em>) popraw niedoświetlone zdjęcie wykonane w ciemnym pomieszczeniu.",
    "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "c2_narzedzie",
+       "Narzędzie korekcji (Poziomy czy Jasność/Kontrast)",
+       ""
+      ],
+      [
+       "c2_ustawienia",
+       "Ustawienia, które dały najlepszy efekt",
+       ""
+      ]
+     ]
+    },
     {
      "typ": "tekst",
      "id": "c2_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Co zmieniło się w histogramie i w wyglądzie zdjęcia"
     },
     {
      "typ": "zrzut",
      "id": "c2_zrzut",
-     "opis": "efekt ćwiczenia 2"
+     "opis": "zdjęcie przed i po korekcji"
     }
    ]
   },
   {
    "nr": 3,
-   "tytul": "Ćwiczenie 3",
-   "poziom": "ćwiczenie branżowe",
+   "tytul": "Usuwanie rysy lub zabrudzenia stemplem",
+   "poziom": "wymagania rozszerzające · ocena 4 · ćwiczenie branżowe",
    "polecenie": "Pobierz zdjęcie elementu technicznego z rysą lub zabrudzeniem. Użyj narzędzia <em>Stempel</em> / <em>Naprawianie</em>, aby bezśladowo usunąć uszkodzenie z powierzchni.",
    "pola": [
     {
@@ -61,6 +91,11 @@
        "c3_program",
        "Program, w którym to zrobiłeś",
        ""
+      ],
+      [
+       "c3_wada",
+       "Jaką wadę usuwałeś i z jakiego elementu",
+       ""
       ]
      ]
     },
@@ -68,19 +103,19 @@
      "typ": "tekst",
      "id": "c3_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jak dobrałeś źródło stempla, żeby naprawa była niewidoczna"
     },
     {
      "typ": "zrzut",
      "id": "c3_zrzut",
-     "opis": "efekt ćwiczenia 3"
+     "opis": "fragment przed i po — widać, że śladu nie ma"
     }
    ]
   },
   {
    "nr": 4,
-   "tytul": "Ćwiczenie 4",
-   "poziom": "ćwiczenie zaawansowane",
+   "tytul": "Pełna korekta zdjęcia produktowego",
+   "poziom": "wymagania dopełniające · ocena 5",
    "polecenie": "Wykonaj pełną korektę zdjęcia produktowego dla swojej branży: skadruj obraz, popraw balans bieli, wyretuszuj tło, wyostrz kluczowy detal i wyeksportuj wynik w dwóch wersjach (do druku i na stronę www).",
    "pola": [
     {
@@ -95,6 +130,16 @@
        "c4_program",
        "Program, w którym to zrobiłeś",
        ""
+      ],
+      [
+       "c4_wersje",
+       "Nazwy plików: wersja do druku i wersja na stronę www",
+       ""
+      ],
+      [
+       "c4_rozmiary",
+       "Rozmiar obu wersji",
+       "w pikselach i MB"
       ]
      ]
     },
@@ -102,12 +147,12 @@
      "typ": "tekst",
      "id": "c4_co",
      "wiersze": 3,
-     "pytanie": "Co zrobiłeś — najważniejsze kroki i narzędzia, a jeśli nie skończyłeś, na czym stanąłeś"
+     "pytanie": "Jakie korekty zrobiłeś po kolei i czym różnią się obie wersje wyniku"
     },
     {
      "typ": "zrzut",
      "id": "c4_zrzut",
-     "opis": "efekt ćwiczenia 4"
+     "opis": "zdjęcie przed i po oraz informacje o obu plikach"
     }
    ]
   },
