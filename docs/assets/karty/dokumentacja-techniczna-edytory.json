@@ -8,7 +8,7 @@
   {
    "nr": 1,
    "tytul": "Ćwiczenie 1",
-   "poziom": "ćwiczenie podstawowe",
+   "poziom": "ocena 2–4 · od wymagań koniecznych do rozszerzających",
    "polecenie": "Wstaw obraz do dokumentu, użyj funkcji <em>Wstaw podpis</em> i sprawdź, czy dodanie drugiego obrazka powyżej automatycznie zmieni numerację.",
    "pola": [
     {
@@ -27,7 +27,7 @@
   {
    "nr": 2,
    "tytul": "Ćwiczenie 2",
-   "poziom": "ćwiczenie średnio zaawansowane",
+   "poziom": "ocena 4 · wymagania rozszerzające",
    "polecenie": "Utwórz proste schematyczne rysunki wektorowe w edytorze i nałóż na nie 3 odnośniki z numerami pozycji. Zgrupuj obiekty.",
    "pola": [
     {
@@ -46,7 +46,7 @@
   {
    "nr": 3,
    "tytul": "Ćwiczenie 3",
-   "poziom": "ćwiczenie branżowe",
+   "poziom": "ocena 4 · wymagania rozszerzające, ćwiczenie branżowe",
    "polecenie": "Przygotuj kartę techniczną wyrobu/maszyny ze swojego zawodu. Zamieść rysunek, tabelę parametrów technicznych oraz tabelę zestawieniową części (BOM).",
    "pola": [
     {
@@ -80,7 +80,7 @@
   {
    "nr": 4,
    "tytul": "Ćwiczenie 4",
-   "poziom": "ćwiczenie zaawansowane",
+   "poziom": "ocena 5 · wymagania dopełniające",
    "polecenie": "Stwórz 3-stronicową dokumentację techniczną zawierającą co najmniej 3 rysunki z odnośnikami, 2 tabele specyfikacji oraz wygenerowany automatyczny spis ilustracji i spis tabel.",
    "pola": [
     {
@@ -145,6 +145,26 @@
      "id": "klopot",
      "wiersze": 3,
      "pytanie": "Co nie wyszło za pierwszym razem i jak sobie z tym poradziłeś"
+    }
+   ]
+  },
+  {
+   "nr": 7,
+   "tytul": "Samoocena",
+   "poziom": "",
+   "polecenie": "Wróć do <strong>kryteriów sukcesu</strong> na stronie tematu i odpowiedz krótko — ta rubryka nie jest oceniana.",
+   "pola": [
+    {
+     "typ": "tekst",
+     "id": "s_zaskoczenie",
+     "wiersze": 2,
+     "pytanie": "Co cię zaskoczyło albo czego nowego się dowiedziałeś o dokumentacji technicznej"
+    },
+    {
+     "typ": "tekst",
+     "id": "s_wniosek",
+     "wiersze": 2,
+     "pytanie": "Które kryteria sukcesu umiesz już bez pomocy, a które musisz jeszcze przećwiczyć"
     }
    ]
   }
